@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Description · Santhosh Reddy Dwarampudi</title>
+    <meta
+      name="description"
+      content="Project descriptions for MargRakshak, Sign Language Recognition, JalRakshak, Nexora and Algorithms Visualizer by Santhosh Reddy Dwarampudi."
+    />
+    <meta name="author" content="Santhosh Reddy Dwarampudi" />
+    <meta name="theme-color" content="#f3f6fa" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4233f'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='white'%3ES%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Set the theme before first paint so the page never flashes the wrong one -->
+    <script>
+      (function () {
+        var theme;
+        try {
+          theme = localStorage.getItem("theme");
+        } catch (e) {}
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" hidden>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" /></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path
+          d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+        />
+      </symbol>
+    </svg>
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" data-nav>
+      <div class="wrap nav__in">
+        <a class="nav__brand" href="./index.html">Santhosh Reddy</a>
+
+        <div class="nav__actions">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme">
+            <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon" /></svg>
+            <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun" /></svg>
+          </button>
+          <a class="btn btn--ghost btn--sm" href="./index.html#projects">
+            <svg class="icon" aria-hidden="true"><use href="#i-back" /></svg>
+            All projects
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="pd-page wrap" id="main">
+      <h1 class="pd-page__title">Project <span>Description</span></h1>
+
+      <!-- MARGRAKSHAK -->
+      <article class="pd" id="margrakshak">
+        <h2 class="pd__name">MargRakshak</h2>
+
+        <h3>Project Overview</h3>
+        <p>
+          MargRakshak is a civic complaint platform. Citizens report potholes, garbage, water leaks and broken
+          streetlights, then follow each complaint through to resolution. "Marg Rakshak" means "guardian of the road".
+          The project is being built in phases: the first phase (accounts and complaint submission) is complete, and
+          the AI features come next.
+        </p>
+
+        <h3>Technologies Used</h3>
+        <ol class="pd__list">
+          <li><strong>Frontend:</strong> React 19, TypeScript, Vite and React Router.</li>
+          <li><strong>Backend:</strong> FastAPI, SQLAlchemy 2, Pydantic and Alembic migrations.</li>
+          <li><strong>Database:</strong> PostgreSQL 17 with PostGIS, running in Docker.</li>
+          <li><strong>Sign-in:</strong> Argon2 password hashes and a JWT session cookie.</li>
+          <li><strong>Tests:</strong> pytest, run against a real PostgreSQL database.</li>
+        </ol>
+
+        <h3>Features</h3>
+        <ol class="pd__list">
+          <li><strong>Accounts:</strong> sign up, log in and log out, with the session kept in an HttpOnly cookie.</li>
+          <li>
+            <strong>Report guide:</strong> explains what makes a useful report and what can be reported in each
+            category, with a shortcut into the form.
+          </li>
+          <li>
+            <strong>Complaint submission:</strong> title, category, description and an optional address or landmark.
+            Double clicks and retries never create a duplicate.
+          </li>
+          <li>
+            <strong>My Complaints:</strong> every complaint you have filed with its ID, category, location, date and
+            status (Pending, In progress, Resolved or Rejected), plus summary counts.
+          </li>
+          <li><strong>Community:</strong> a shared board where signed-in users post updates for everyone to read.</li>
+          <li><strong>Articles:</strong> short guides on reporting well and staying safe around road hazards.</li>
+          <li><strong>Responsive layout:</strong> works from phone widths up to desktop.</li>
+        </ol>
+
+        <h3>Implementation Details</h3>
+        <ol class="pd__list">
+          <li>
+            <strong>Authentication:</strong> the session is a JWT in an HttpOnly, SameSite=Lax cookie, so page scripts
+            cannot read it. A failed login takes about the same time whether or not the email exists.
+          </li>
+          <li>
+            <strong>Idempotent submission:</strong> every complaint request carries an Idempotency-Key. A unique
+            constraint and an INSERT ... ON CONFLICT DO NOTHING return the original complaint on a retry instead of
+            creating a second one.
+          </li>
+          <li>
+            <strong>Same-origin API:</strong> the Vite dev server proxies /api to the backend, so the session cookie
+            stays first-party and no CORS setup is needed.
+          </li>
+        </ol>
+
+        <h3>Roadmap</h3>
+        <ol class="pd__list">
+          <li>Image upload and YOLO road damage detection for potholes and cracks.</li>
+          <li>GPS capture and map visualization.</li>
+          <li>Duplicate complaint detection.</li>
+          <li>Severity scoring and priority assignment.</li>
+          <li>AI complaint summaries and an admin dashboard.</li>
+        </ol>
+
+        <div class="pd__actions">
+          <a
+            class="btn btn--primary"
+            href="https://github.com/SanthoshReddy8/MargRakshak"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+            GitHub Link
+          </a>
+          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+        </div>
+      </article>
+
+      <!-- SIGN LANGUAGE RECOGNITION -->
+      <article class="pd" id="sign-language">
+        <h2 class="pd__name">Real-Time Sign Language Recognition</h2>
+
+        <h3>Project Overview</h3>
+        <p>
+          A real-time sign language recognition system that uses computer vision and machine learning to identify hand
+          gestures and translate them into text.
+        </p>
+
+        <h3>Technologies Used</h3>
+        <ol class="pd__list">
+          <li><strong>Python:</strong> the language the whole system is written in.</li>
+          <li><strong>OpenCV:</strong> captures and processes the video frames.</li>
+          <li><strong>MediaPipe:</strong> extracts hand landmarks from each frame.</li>
+          <li><strong>LSTM model:</strong> classifies dynamic gestures from the landmark sequences.</li>
+        </ol>
+
+        <h3>How It Works</h3>
+        <ol class="pd__list">
+          <li>OpenCV reads the live video and prepares each frame.</li>
+          <li>MediaPipe locates the hand and returns its landmarks.</li>
+          <li>The LSTM-based model classifies the gesture from the sequence of landmarks.</li>
+          <li>The recognized sign and the model's predictions are shown on screen as readable text, in real time.</li>
+        </ol>
+
+        <div class="pd__actions">
+          <a
+            class="btn btn--primary"
+            href="https://github.com/SanthoshReddy8/Sign-Language-Recognition"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+            GitHub Link
+          </a>
+          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+        </div>
+      </article>
+
+      <!-- JALRAKSHAK -->
+      <article class="pd" id="jalrakshak">
+        <h2 class="pd__name">JalRakshak</h2>
+
+        <h3>Project Overview</h3>
+        <p>
+          JalRakshak is a civic issue reporting platform. Citizens report water leaks, blocked drains, garbage, broken
+          streetlights and road damage, upvote reports from their neighbours and track each report until it is
+          resolved.
+        </p>
+
+        <h3>Technologies Used</h3>
+        <ol class="pd__list">
+          <li><strong>Frontend:</strong> React, Vite and Material UI.</li>
+          <li><strong>Backend:</strong> Node.js and Express.</li>
+          <li><strong>Database and sign-in:</strong> Firebase Realtime Database and Firebase Authentication.</li>
+        </ol>
+
+        <h3>Features</h3>
+        <ol class="pd__list">
+          <li>
+            <strong>Report an issue:</strong> a short form with a category, area, description and an optional photo.
+          </li>
+          <li>
+            <strong>Issue feed:</strong> search by title or area, filter by category and status, and upvote. The most
+            upvoted issues are listed first.
+          </li>
+          <li>
+            <strong>Status tracking:</strong> every report is open, in progress or resolved. Admins update the status
+            from the feed.
+          </li>
+          <li><strong>My Reports:</strong> the profile page lists everything you have reported.</li>
+          <li><strong>Community page, articles and translation.</strong></li>
+        </ol>
+
+        <h3>Implementation Details</h3>
+        <ol class="pd__list">
+          <li>
+            <strong>Search:</strong> an inverted index over issue titles, locations and descriptions cuts search time
+            by up to 60%.
+          </li>
+          <li>
+            <strong>Admin role:</strong> a user signs up first and is then promoted to admin with a back-end script.
+          </li>
+        </ol>
+
+        <div class="pd__actions">
+          <a
+            class="btn btn--primary"
+            href="https://github.com/SanthoshReddy8/JalRakshak"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+            GitHub Link
+          </a>
+          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+        </div>
+      </article>
+
+      <!-- NEXORA -->
+      <article class="pd" id="nexora">
+        <h2 class="pd__name">Nexora</h2>
+
+        <h3>Project Overview</h3>
+        <p>
+          Nexora automates everyday business processes with AI to cut manual effort. It brings together email
+          analysis, video summarization, document processing and a chatbot for customer service, reducing manual
+          effort by up to 40%.
+        </p>
+
+        <h3>Technologies Used</h3>
+        <ol class="pd__list">
+          <li>
+            <strong>AI models:</strong> a custom-trained Logistic Regression model with TF-IDF vectorization, the
+            Google Gemini API and OpenAI Whisper.
+          </li>
+          <li><strong>Data processing:</strong> Pandas, NumPy, PyPDF2 and Camelot.</li>
+          <li><strong>Frontend:</strong> React and Tailwind CSS.</li>
+          <li><strong>Backend:</strong> Flask (Python).</li>
+          <li><strong>Database and sign-in:</strong> Firebase and Firebase Authentication.</li>
+        </ol>
+
+        <h3>Features</h3>
+        <ol class="pd__list">
+          <li>
+            <strong>Email analysis:</strong> retrieves emails through the Gmail API, flags negative or frustrated
+            messages and produces a downloadable summary of the reasons.
+          </li>
+          <li>
+            <strong>Video summarization:</strong> generates bullet points and summary documents from video content,
+            with translation into English, Spanish, French and German.
+          </li>
+          <li>
+            <strong>Document processing:</strong> pulls PDF invoices from emails or uploads and converts the fields
+            the user selects into Excel spreadsheets.
+          </li>
+          <li><strong>Chatbot:</strong> a conversational interface for product questions and customer service.</li>
+        </ol>
+
+        <h3>Implementation Details</h3>
+        <ol class="pd__list">
+          <li>
+            <strong>Email analysis:</strong> the custom Logistic Regression model works alongside Gemini to detect
+            sentiment. The custom model reaches an accuracy of 95.81%.
+          </li>
+          <li>
+            <strong>Video summarization:</strong> the audio track is extracted, transcribed with Whisper and then
+            summarized with NLP techniques.
+          </li>
+          <li>
+            <strong>Document processing:</strong> PyPDF2 and Camelot extract the invoice data, and only the columns
+            the user picks go into the Excel sheet.
+          </li>
+        </ol>
+
+        <div class="pd__actions">
+          <a
+            class="btn btn--primary"
+            href="https://github.com/SanthoshReddy8/Nexora"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+            GitHub Link
+          </a>
+          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+        </div>
+      </article>
+
+      <!-- ALGORITHMS VISUALIZER -->
+      <article class="pd" id="algorithms-visualizer">
+        <h2 class="pd__name">Algorithms Visualizer</h2>
+
+        <h3>Project Overview</h3>
+        <p>
+          Algorithms Visualizer is a web page that animates how common algorithms work, one step at a time. It has
+          three visualizers: searching and sorting on an array of bars, traversals on a tree, and traversals on a
+          graph.
+        </p>
+
+        <h3>Technologies Used</h3>
+        <ol class="pd__list">
+          <li><strong>HTML5 and CSS3:</strong> page structure, controls and styling.</li>
+          <li><strong>JavaScript:</strong> the algorithms and the animation logic.</li>
+          <li><strong>p5.js:</strong> draws and animates the searching and sorting bars.</li>
+          <li><strong>D3.js:</strong> draws the tree and graph visualizations.</li>
+        </ol>
+
+        <h3>Features</h3>
+        <ol class="pd__list">
+          <li>
+            <strong>Sorting:</strong> Insertion Sort, Selection Sort, Bubble Sort, Merge Sort, Quick Sort and Radix
+            Sort.
+          </li>
+          <li><strong>Searching:</strong> Binary Search and Linear Search.</li>
+          <li><strong>Tree traversal:</strong> depth-first search and breadth-first search on a tree.</li>
+          <li><strong>Graph traversal:</strong> depth-first search and breadth-first search on a graph.</li>
+          <li>
+            <strong>Controls:</strong> a speed slider on every visualizer, a count slider that sets the array size
+            from 10 to 200 bars, and a reset button.
+          </li>
+        </ol>
+
+        <div class="pd__actions">
+          <a
+            class="btn btn--primary"
+            href="https://github.com/SanthoshReddy8/Algorithms-visualization"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
+            GitHub Link
+          </a>
+          <a
+            class="btn btn--ghost"
+            href="https://algorithms-visualization-olive.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Project
+          </a>
+          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer wrap">
+      <p>© 2026 Santhosh Reddy Dwarampudi · Anaparthi, India</p>
+      <a class="link" href="./index.html">Back to portfolio</a>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>

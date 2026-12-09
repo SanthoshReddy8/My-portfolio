@@ -67,6 +67,29 @@
         <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
       </symbol>
       <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+        <rect x="2" y="9" width="4" height="12" />
+        <circle cx="4" cy="4" r="2" />
+      </symbol>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path
+          d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+        />
+      </symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24">
+        <rect x="2" y="2" width="20" height="20" rx="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
+      </symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24">
+        <path d="M22 10v6M2 10l10-5 10 5-10 5zM6 12v5c3 3 9 3 12 0v-5" />
+      </symbol>
+      <symbol id="i-college" viewBox="0 0 24 24">
+        <path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z" />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24">
+        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+      </symbol>
     </svg>
 
     <a class="skip" href="#main">Skip to content</a>
@@ -77,11 +100,12 @@
 
         <nav aria-label="Sections">
           <ul class="nav__links">
-            <li><a href="#work">Work</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#credentials">Credentials</a></li>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#work">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#credentials">Credentials</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -103,47 +127,55 @@
       <!-- HERO -->
       <section class="hero wrap" id="top">
         <div class="hero__text">
-          <p class="eyebrow">
-            <span>Software Engineer <span class="eyebrow__place">· Anaparthi, India</span></span>
-          </p>
+          <h1 class="hero__name">Hi, I'm <span>Santhosh Reddy</span></h1>
 
-          <h1 class="hero__name">
-            <span>Santhosh Reddy</span>
-            <span class="hero__surname">Dwarampudi</span>
-          </h1>
+          <p class="hero__role">Software Engineer</p>
 
-          <p class="hero__lede">
-            At MAQ Software I built an end-to-end Python platform that converts
-            <strong>Alteryx workflows into Databricks notebooks</strong>, reducing migration effort by
-            <strong>75%</strong>. I also build full-stack and computer vision projects, and I've reached
-            <strong>3 Stars on CodeChef</strong>.
+          <p class="hero__tags">
+            National Institute of Technology, Srinagar '25
+            <span class="hero__sep" aria-hidden="true">|</span>
+            Computer Science &amp; Engineering
+            <span class="hero__sep" aria-hidden="true">|</span>
+            Ex-ML Intern at Exposys Datalabs
           </p>
 
           <div class="hero__cta">
-            <a class="btn btn--primary" href="mailto:dsanthoshreddy2003@gmail.com">
-              <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
-              Email me
-            </a>
+            <a class="btn btn--primary" href="#contact">Let's Talk</a>
             <a class="btn btn--ghost" href="./assets/Santhosh-Reddy-Resume.pdf" download>
               <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
               Download résumé
             </a>
           </div>
 
-          <ul class="hero__links">
+          <ul class="socials">
             <li>
-              <a class="link" href="https://github.com/SanthoshReddy8" target="_blank" rel="noopener noreferrer">
-                GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              <a
+                href="https://www.linkedin.com/in/d-santhosh-reddy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/SanthoshReddy8" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
               </a>
             </li>
             <li>
               <a
-                class="link"
-                href="https://www.linkedin.com/in/d-santhosh-reddy/"
+                href="https://www.instagram.com/santhoshreddy.8/"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Instagram"
               >
-                LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+                <svg class="icon" aria-hidden="true"><use href="#i-instagram" /></svg>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:dsanthoshreddy2003@gmail.com" aria-label="Email">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
               </a>
             </li>
           </ul>
@@ -180,26 +212,198 @@
         </div>
       </dl>
 
+      <!-- ABOUT -->
+      <section class="section wrap" id="about" aria-labelledby="about-h">
+        <div class="section__head">
+          <h2 id="about-h">About</h2>
+        </div>
+
+        <div class="section__body">
+          <p class="about__text">
+            Greetings of the day! My name is Santhosh Reddy Dwarampudi, a resident of Anaparthi. I completed my
+            Bachelor of Technology in Computer Science &amp; Engineering at the
+            <strong>National Institute of Technology, Srinagar</strong>, Jammu &amp; Kashmir, India. I joined
+            <strong>MAQ Software</strong>, Hyderabad, as a Software Engineer I in July 2025. As a tech enthusiast, I
+            am passionate about contributing to innovative projects that make a real difference. I follow industry
+            trends closely and keep learning, which helps me stay aligned with the evolving IT landscape. I aspire to
+            apply my technical skills to real-world challenges while continuing to grow in the field, and I am always
+            eager to connect with IT professionals who share this enthusiasm and to learn from their experiences.
+          </p>
+
+          <details class="more">
+            <summary class="btn btn--primary btn--sm">
+              <span class="more__closed">Read more</span>
+              <span class="more__opened">Show less</span>
+            </summary>
+
+            <div class="skillset">
+              <h3 class="skillset__title">My <span>Skills</span></h3>
+
+              <div class="skillset__grid">
+                <section class="skillcard">
+                  <p class="skillcard__num" aria-hidden="true">01</p>
+                  <h4>Languages</h4>
+                  <ul>
+                    <li>C</li>
+                    <li>C++</li>
+                    <li>C#</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                  </ul>
+                </section>
+                <section class="skillcard">
+                  <p class="skillcard__num" aria-hidden="true">02</p>
+                  <h4>Frameworks and developer tools</h4>
+                  <ul>
+                    <li>ASP.NET</li>
+                    <li>React</li>
+                    <li>Angular</li>
+                    <li>GitHub</li>
+                    <li>Visual Studio</li>
+                  </ul>
+                </section>
+                <section class="skillcard">
+                  <p class="skillcard__num" aria-hidden="true">03</p>
+                  <h4>Cloud and DevOps</h4>
+                  <ul>
+                    <li>Azure</li>
+                    <li>Databricks</li>
+                    <li>Azure Data Factory</li>
+                    <li>Jenkins</li>
+                    <li>Azure DevOps</li>
+                    <li>Docker</li>
+                    <li>Git</li>
+                  </ul>
+                </section>
+                <section class="skillcard">
+                  <p class="skillcard__num" aria-hidden="true">04</p>
+                  <h4>Core CS</h4>
+                  <ul>
+                    <li>Data Structures &amp; Algorithms</li>
+                    <li>OOP</li>
+                    <li>DBMS</li>
+                    <li>Operating Systems</li>
+                    <li>Computer Networks</li>
+                  </ul>
+                </section>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="section wrap" id="education" aria-labelledby="education-h">
+        <div class="section__head">
+          <h2 id="education-h">Education</h2>
+        </div>
+
+        <div class="section__body">
+          <div class="edu">
+            <article class="edu__card">
+              <div class="edu__art"><svg class="icon" aria-hidden="true"><use href="#i-cap" /></svg></div>
+              <div class="edu__body">
+                <h3>National Institute of Technology, Srinagar</h3>
+                <p class="edu__course">Bachelor of Technology, Computer Science &amp; Engineering</p>
+                <dl class="edu__facts">
+                  <div>
+                    <dt>Period</dt>
+                    <dd>2021 – 2025</dd>
+                  </div>
+                  <div>
+                    <dt>CGPA</dt>
+                    <dd>7.02 / 10</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="edu__card">
+              <div class="edu__art"><svg class="icon" aria-hidden="true"><use href="#i-college" /></svg></div>
+              <div class="edu__body">
+                <h3>Tirumala Junior College, Rajahmundry</h3>
+                <p class="edu__course">Senior Secondary Education</p>
+                <dl class="edu__facts">
+                  <div>
+                    <dt>Year</dt>
+                    <dd>2021</dd>
+                  </div>
+                  <div>
+                    <dt>Percentage</dt>
+                    <dd>97.3%</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+            <article class="edu__card">
+              <div class="edu__art"><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg></div>
+              <div class="edu__body">
+                <h3>Annapurna High School, Mandapeta</h3>
+                <p class="edu__course">Matriculation</p>
+                <dl class="edu__facts">
+                  <div>
+                    <dt>Year</dt>
+                    <dd>2019</dd>
+                  </div>
+                  <div>
+                    <dt>Percentage</dt>
+                    <dd>98%</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- WORK -->
       <section class="section wrap" id="work" aria-labelledby="work-h">
         <div class="section__head">
-          <h2 id="work-h">Work</h2>
+          <h2 id="work-h">My Work Experience</h2>
         </div>
 
         <div class="section__body">
           <article class="job">
-            <header class="job__head">
-              <div>
-                <h3 class="job__company">MAQ Software</h3>
-                <p class="job__role">Software Engineer I</p>
-              </div>
-              <p class="job__meta">
-                <span>July 2025 – December 2026</span>
-                <span>Hyderabad, India</span>
-              </p>
-            </header>
+            <h3 class="job__company">MAQ Software</h3>
 
-            <ul class="bullets">
+            <dl class="job__facts">
+              <div>
+                <dt>Type</dt>
+                <dd>Full-Time</dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>Software Engineer I</dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>MAQ Software, Hyderabad, India</dd>
+              </div>
+              <div>
+                <dt>Duration</dt>
+                <dd>July 2025 – December 2026</dd>
+              </div>
+              <div>
+                <dt>Job Overview</dt>
+                <dd>
+                  As a Software Engineer I at MAQ Software, I designed and developed an end-to-end Python platform
+                  that migrates Alteryx workflows into Databricks notebooks, reducing migration effort by 75%. My role
+                  involved integrating Azure OpenAI into the migration process, building CI/CD pipelines with Jenkins
+                  and Azure DevOps, and working with stakeholders to onboard and validate data in Unity Catalog.
+                </dd>
+              </div>
+            </dl>
+
+            <details class="more">
+              <summary class="btn btn--primary btn--sm">
+                <span class="more__closed">Read more</span>
+                <span class="more__opened">Show less</span>
+              </summary>
+
+              <ul class="bullets">
               <li>
                 Designed and developed an end-to-end <strong>Alteryx migration platform</strong> in Python that
                 automates workflow conversion into <strong>Databricks notebooks</strong>, reducing migration effort by
@@ -249,20 +453,43 @@
               </ol>
               <figcaption>The migration pipeline, with its 8 stages simplified to three phases.</figcaption>
             </figure>
+            </details>
           </article>
 
           <article class="job">
-            <header class="job__head">
-              <div>
-                <h3 class="job__company">Exposys Datalabs</h3>
-                <p class="job__role">ML Intern</p>
-              </div>
-              <p class="job__meta">
-                <span>Nov 2024 – Jan 2025</span>
-              </p>
-            </header>
+            <h3 class="job__company">Exposys Datalabs</h3>
 
-            <ul class="bullets">
+            <dl class="job__facts">
+              <div>
+                <dt>Type</dt>
+                <dd>Internship</dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd>ML Intern</dd>
+              </div>
+              <div>
+                <dt>Duration</dt>
+                <dd>Nov 2024 – Jan 2025</dd>
+              </div>
+              <div>
+                <dt>Job Overview</dt>
+                <dd>
+                  As an ML Intern at Exposys Datalabs, I developed an AI-powered Smart Posture Monitoring System that
+                  uses a Raspberry Pi and wearable sensors to detect incorrect sitting and standing postures in real
+                  time. The work covered collecting and analyzing sensor data, training a classification model and
+                  alerting users when their posture needed correcting.
+                </dd>
+              </div>
+            </dl>
+
+            <details class="more">
+              <summary class="btn btn--primary btn--sm">
+                <span class="more__closed">Read more</span>
+                <span class="more__opened">Show less</span>
+              </summary>
+
+              <ul class="bullets">
               <li>
                 Developed an AI-powered <strong>Smart Posture Monitoring System</strong> using
                 <strong>Raspberry Pi</strong> and wearable sensors to detect incorrect sitting and standing postures
@@ -281,6 +508,7 @@
                 and exported monitoring data for further analysis.
               </li>
             </ul>
+            </details>
           </article>
         </div>
       </section>
@@ -292,29 +520,32 @@
         </div>
 
         <div class="section__body">
-          <div class="projects">
-            <article class="project">
-              <p class="label">Civic reporting with road damage detection</p>
-              <h3 class="project__name">MargRakshak</h3>
-              <p class="project__desc">
-                Citizens report and track local infrastructure issues through responsive dashboards and complaint
-                workflows, with user authentication, status tracking and role-based access for citizens and
-                administrators. YOLO and OpenCV detect potholes and cracks in the photos people submit.
+          <ol class="timeline">
+            <li class="tl">
+              <p class="label">Civic complaint platform</p>
+              <h3 class="tl__name">MargRakshak</h3>
+              <p class="tl__desc">
+                A full-stack platform where citizens report potholes, garbage, water leaks and broken streetlights,
+                then follow each complaint to resolution. Built with React, TypeScript and FastAPI on PostgreSQL, with
+                secure sign-in, duplicate-proof complaint submission and a dashboard that tracks every complaint's
+                status. YOLO and OpenCV road damage detection is the next phase.
               </p>
               <ul class="tags" aria-label="Built with">
                 <li>React</li>
                 <li>TypeScript</li>
                 <li>Python</li>
                 <li>FastAPI</li>
-                <li>YOLO</li>
-                <li>OpenCV</li>
+                <li>PostgreSQL</li>
               </ul>
-            </article>
+              <a class="link tl__more" href="./project.html#margrakshak" aria-label="Read more about MargRakshak">
+                Read more <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+            </li>
 
-            <article class="project">
+            <li class="tl">
               <p class="label">Real-time computer vision</p>
-              <h3 class="project__name">Sign Language Recognition</h3>
-              <p class="project__desc">
+              <h3 class="tl__name">Real-Time Sign Language Recognition</h3>
+              <p class="tl__desc">
                 Recognizes hand gestures from live video and turns them into readable text. MediaPipe and OpenCV
                 extract hand landmarks from each frame, and an LSTM-based model classifies dynamic gestures and shows
                 its predictions as it runs.
@@ -325,22 +556,22 @@
                 <li>MediaPipe</li>
                 <li>LSTM</li>
               </ul>
-            </article>
+              <a
+                class="link tl__more"
+                href="./project.html#sign-language"
+                aria-label="Read more about Real-Time Sign Language Recognition"
+              >
+                Read more <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+            </li>
 
-            <article class="project">
+            <li class="tl">
               <p class="label">Civic issue reporting platform</p>
-              <h3 class="project__name">
-                <a href="https://github.com/SanthoshReddy8/JalRakshak" target="_blank" rel="noopener noreferrer">
-                  JalRakshak
-                </a>
-              </h3>
-              <p class="project__desc">
+              <h3 class="tl__name">JalRakshak</h3>
+              <p class="tl__desc">
                 Citizens report, categorize, upvote and track neighbourhood infrastructure problems all the way
-                through to resolution.
-              </p>
-              <p class="project__metric">
-                <strong>Up to 60%</strong>
-                <span>less search time, from an inverted index over issue titles, locations and descriptions.</span>
+                through to resolution. An inverted index over issue titles, locations and descriptions cuts search
+                time by up to 60%.
               </p>
               <ul class="tags" aria-label="Built with">
                 <li>React.js</li>
@@ -348,25 +579,18 @@
                 <li>Express.js</li>
                 <li>Firebase</li>
               </ul>
-              <p class="project__more">
-                View code on GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
-              </p>
-            </article>
+              <a class="link tl__more" href="./project.html#jalrakshak" aria-label="Read more about JalRakshak">
+                Read more <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+            </li>
 
-            <article class="project">
+            <li class="tl">
               <p class="label">AI business productivity platform</p>
-              <h3 class="project__name">
-                <a href="https://github.com/SanthoshReddy8/Nexora" target="_blank" rel="noopener noreferrer">
-                  Nexora
-                </a>
-              </h3>
-              <p class="project__desc">
+              <h3 class="tl__name">Nexora</h3>
+              <p class="tl__desc">
                 Email sentiment analysis with TF-IDF and Logistic Regression, audio and video transcription with
-                Whisper, multilingual summaries with Gemini, and invoice extraction with Camelot and Pandas.
-              </p>
-              <p class="project__metric">
-                <strong>Up to 40%</strong>
-                <span>less manual effort across email analysis, media summaries and invoice analytics.</span>
+                Whisper, multilingual summaries with Gemini, and invoice extraction with Camelot and Pandas. Together
+                they cut manual effort by up to 40%.
               </p>
               <ul class="tags" aria-label="Built with">
                 <li>React.js</li>
@@ -377,83 +601,41 @@
                 <li>Gemini API</li>
                 <li>Gmail API</li>
               </ul>
-              <p class="project__more">
-                View code on GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              <a class="link tl__more" href="./project.html#nexora" aria-label="Read more about Nexora">
+                Read more <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+            </li>
+
+            <li class="tl">
+              <p class="label">Interactive learning tool</p>
+              <h3 class="tl__name">Algorithms Visualizer</h3>
+              <p class="tl__desc">
+                A browser tool that animates how algorithms work, step by step. It covers eight searching and sorting
+                algorithms, plus depth-first and breadth-first traversal on trees and graphs, with sliders for speed
+                and input size.
               </p>
-            </article>
-          </div>
+              <ul class="tags" aria-label="Built with">
+                <li>JavaScript</li>
+                <li>p5.js</li>
+                <li>D3.js</li>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+              <a
+                class="link tl__more"
+                href="./project.html#algorithms-visualizer"
+                aria-label="Read more about Algorithms Visualizer"
+              >
+                Read more <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+            </li>
+          </ol>
 
           <p class="section__after">
             <a class="link" href="https://github.com/SanthoshReddy8?tab=repositories" target="_blank" rel="noopener noreferrer">
               More projects on GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </p>
-        </div>
-      </section>
-
-      <!-- SKILLS -->
-      <section class="section wrap" id="skills" aria-labelledby="skills-h">
-        <div class="section__head">
-          <h2 id="skills-h">Skills</h2>
-        </div>
-
-        <div class="section__body">
-          <dl class="skills">
-            <div>
-              <dt>Languages</dt>
-              <dd>
-                <ul class="tags">
-                  <li>C</li>
-                  <li>C++</li>
-                  <li>C#</li>
-                  <li>Python</li>
-                  <li>Java</li>
-                  <li>HTML</li>
-                  <li>CSS</li>
-                  <li>JavaScript</li>
-                  <li>TypeScript</li>
-                </ul>
-              </dd>
-            </div>
-            <div>
-              <dt>Frameworks and developer tools</dt>
-              <dd>
-                <ul class="tags">
-                  <li>ASP.NET</li>
-                  <li>React</li>
-                  <li>Angular</li>
-                  <li>GitHub</li>
-                  <li>Visual Studio</li>
-                </ul>
-              </dd>
-            </div>
-            <div>
-              <dt>Cloud and DevOps</dt>
-              <dd>
-                <ul class="tags">
-                  <li>Azure</li>
-                  <li>Databricks</li>
-                  <li>Azure Data Factory</li>
-                  <li>Jenkins</li>
-                  <li>Azure DevOps</li>
-                  <li>Docker</li>
-                  <li>Git</li>
-                </ul>
-              </dd>
-            </div>
-            <div>
-              <dt>Core CS</dt>
-              <dd>
-                <ul class="tags">
-                  <li>Data Structures &amp; Algorithms</li>
-                  <li>OOP</li>
-                  <li>DBMS</li>
-                  <li>Operating Systems</li>
-                  <li>Computer Networks</li>
-                </ul>
-              </dd>
-            </div>
-          </dl>
         </div>
       </section>
 
@@ -510,46 +692,42 @@
         </div>
       </section>
 
-      <!-- EDUCATION -->
-      <section class="section wrap" id="education" aria-labelledby="education-h">
-        <div class="section__head">
-          <h2 id="education-h">Education</h2>
-        </div>
-
-        <div class="section__body">
-          <ul class="edu">
-            <li>
-              <div>
-                <h3>National Institute of Technology, Srinagar</h3>
-                <p>Bachelor of Technology, Computer Science &amp; Engineering</p>
-              </div>
-              <p class="edu__meta"><span>2021 – 2025</span><span>CGPA 7.02 / 10</span></p>
-            </li>
-            <li>
-              <div>
-                <h3>Tirumala Junior College, Rajahmundry</h3>
-                <p>Senior Secondary Education</p>
-              </div>
-              <p class="edu__meta"><span>2021</span><span>97.3%</span></p>
-            </li>
-            <li>
-              <div>
-                <h3>Annapurna High School, Mandapeta</h3>
-                <p>Matriculation</p>
-              </div>
-              <p class="edu__meta"><span>2019</span><span>98%</span></p>
-            </li>
-          </ul>
-        </div>
-      </section>
-
       <!-- CONTACT -->
       <section class="contact wrap" id="contact" aria-labelledby="contact-h">
         <div class="contact__band">
-          <h2 id="contact-h">Get in touch</h2>
+          <h2 id="contact-h">Contact <span>Me!</span></h2>
           <p class="contact__lede">
-            Want to talk about data engineering, AI tooling or a project idea? Email is the fastest way to reach me.
+            Want to talk about data engineering, AI tooling or a project idea? Send me a message.
           </p>
+
+          <form class="form" action="mailto:dsanthoshreddy2003@gmail.com" method="get" data-contact-form>
+            <label class="sr-only" for="cf-name">Full name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Full Name" autocomplete="name" required />
+
+            <label class="sr-only" for="cf-email">Email address</label>
+            <input
+              id="cf-email"
+              name="email"
+              type="email"
+              placeholder="Email Address"
+              autocomplete="email"
+              required
+            />
+
+            <label class="sr-only" for="cf-mobile">Mobile number (optional)</label>
+            <input id="cf-mobile" name="mobile" type="tel" placeholder="Mobile Number" autocomplete="tel" />
+
+            <label class="sr-only" for="cf-subject">Email subject</label>
+            <input id="cf-subject" name="subject" type="text" placeholder="Email Subject" required />
+
+            <label class="sr-only" for="cf-message">Your message</label>
+            <textarea id="cf-message" name="body" rows="8" placeholder="Your Message" required></textarea>
+
+            <button class="btn btn--primary" type="submit">Submit</button>
+            <p class="form__note">Submitting opens your email app with this message ready to send.</p>
+          </form>
+
+          <p>Or email me directly</p>
 
           <div class="contact__email">
             <a href="mailto:dsanthoshreddy2003@gmail.com">dsanthoshreddy2003@gmail.com</a>

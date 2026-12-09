@@ -48,7 +48,7 @@ window.addEventListener("scroll", updateNav, { passive: true });
 // Copy email
 const copyBtn = document.querySelector("[data-copy]");
 
-if (navigator.clipboard) {
+if (copyBtn && navigator.clipboard) {
   const copyLabel = copyBtn.querySelector("[data-copy-label]");
   copyBtn.hidden = false;
   copyBtn.addEventListener("click", function () {
@@ -58,6 +58,27 @@ if (navigator.clipboard) {
         copyLabel.textContent = "Copy";
       }, 2000);
     });
+  });
+}
+
+// Contact form: the site has no server, so hand the message to the visitor's email app
+const contactForm = document.querySelector("[data-contact-form]");
+
+if (contactForm) {
+  contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const data = new FormData(contactForm);
+    const field = function (name) {
+      return String(data.get(name) || "").trim();
+    };
+    const lines = [field("body"), "", "Name: " + field("name"), "Email: " + field("email")];
+    if (field("mobile")) lines.push("Mobile: " + field("mobile"));
+    window.location.href =
+      contactForm.getAttribute("action") +
+      "?subject=" +
+      encodeURIComponent(field("subject")) +
+      "&body=" +
+      encodeURIComponent(lines.join("\r\n"));
   });
 }
 
