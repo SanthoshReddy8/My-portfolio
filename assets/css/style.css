@@ -736,7 +736,8 @@ strong {
   transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
 
-.project:hover {
+/* Only cards that link somewhere lift on hover */
+.project:has(a):hover {
   transform: translateY(-3px);
   border-color: var(--accent);
   box-shadow: var(--shadow);
