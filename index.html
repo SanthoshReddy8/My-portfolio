@@ -58,15 +58,13 @@
         <rect x="3" y="5" width="18" height="14" rx="2" />
         <path d="m3 7 9 6 9-6" />
       </symbol>
-      <symbol id="i-copy" viewBox="0 0 24 24">
-        <rect x="9" y="9" width="11" height="11" rx="2" />
-        <path d="M5 15V6a2 2 0 0 1 2-2h9" />
-      </symbol>
       <symbol id="i-sun" viewBox="0 0 24 24">
         <circle cx="12" cy="12" r="4" />
         <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
       </symbol>
       <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" /></symbol>
       <symbol id="i-linkedin" viewBox="0 0 24 24">
         <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
         <rect x="2" y="9" width="4" height="12" />
@@ -99,7 +97,7 @@
         <a class="nav__brand" href="#top">Santhosh Reddy</a>
 
         <nav aria-label="Sections">
-          <ul class="nav__links">
+          <ul class="nav__links" id="nav-links">
             <li><a href="#top">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#education">Education</a></li>
@@ -107,6 +105,9 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#credentials">Credentials</a></li>
             <li><a href="#contact">Contact</a></li>
+            <li class="nav__menu-only">
+              <a href="./assets/Santhosh-Reddy-Resume.pdf" download>Download resume</a>
+            </li>
           </ul>
         </nav>
 
@@ -117,8 +118,20 @@
           </button>
           <a class="btn btn--primary btn--sm" href="./assets/Santhosh-Reddy-Resume.pdf" download>
             <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
-            Résumé
+            Resume
           </a>
+          <button
+            class="nav__toggle"
+            type="button"
+            data-menu-toggle
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+            hidden
+          >
+            <svg class="icon icon--menu" aria-hidden="true"><use href="#i-menu" /></svg>
+            <svg class="icon icon--close" aria-hidden="true"><use href="#i-close" /></svg>
+          </button>
         </div>
       </div>
     </header>
@@ -143,7 +156,7 @@
             <a class="btn btn--primary" href="#contact">Let's Talk</a>
             <a class="btn btn--ghost" href="./assets/Santhosh-Reddy-Resume.pdf" download>
               <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
-              Download résumé
+              Download resume
             </a>
           </div>
 
@@ -181,56 +194,77 @@
           </ul>
         </div>
 
-        <figure class="hero__photo">
-          <img
-            src="./assets/images/Santhosh.jpg"
-            alt="Santhosh Reddy in sunglasses and a printed shirt, smiling as he sits on rocks beside a river"
-            width="900"
-            height="1600"
-            fetchpriority="high"
-          />
+        <figure class="hero__art" aria-hidden="true">
+          <svg viewBox="0 0 400 360" xmlns="http://www.w3.org/2000/svg">
+            <rect class="art__back" x="96" y="18" width="286" height="214" rx="18" />
+
+            <g class="art__lift">
+              <rect class="art__win" x="18" y="62" width="322" height="238" rx="18" />
+              <path class="art__rule" d="M18 104h322" />
+              <circle class="art__accent" cx="44" cy="83" r="6" />
+              <circle class="art__muted" cx="64" cy="83" r="6" />
+              <circle class="art__muted" cx="84" cy="83" r="6" />
+
+              <rect class="art__accent" x="44" y="126" width="70" height="10" rx="5" />
+              <rect class="art__muted" x="124" y="126" width="118" height="10" rx="5" />
+              <rect class="art__muted" x="66" y="150" width="94" height="10" rx="5" />
+              <rect class="art__accent" x="170" y="150" width="54" height="10" rx="5" />
+              <rect class="art__muted" x="66" y="174" width="150" height="10" rx="5" />
+              <rect class="art__ink" x="88" y="198" width="86" height="10" rx="5" />
+              <rect class="art__muted" x="184" y="198" width="60" height="10" rx="5" />
+              <rect class="art__muted" x="66" y="222" width="108" height="10" rx="5" />
+              <rect class="art__accent" x="44" y="246" width="46" height="10" rx="5" />
+              <rect class="art__cursor" x="100" y="242" width="3" height="18" rx="1.5" />
+            </g>
+
+            <g class="art__float">
+              <circle class="art__accent" cx="334" cy="62" r="40" />
+              <path class="art__glyph" d="M321 49l-13 13 13 13M347 49l13 13-13 13M340 43l-12 38" />
+            </g>
+
+            <g class="art__float art__float--late">
+              <rect class="art__win" x="232" y="254" width="150" height="84" rx="14" />
+              <circle class="art__ring" cx="262" cy="296" r="15" />
+              <path class="art__check" d="M255 296l5 5 9-10" />
+              <rect class="art__ink" x="290" y="283" width="72" height="9" rx="4.5" />
+              <rect class="art__muted" x="290" y="301" width="50" height="9" rx="4.5" />
+            </g>
+          </svg>
         </figure>
       </section>
-
-      <!-- KEY FACTS -->
-      <dl class="facts wrap">
-        <div>
-          <dt>less migration effort</dt>
-          <dd>75%</dd>
-        </div>
-        <div>
-          <dt>CodeChef max rating (3 Star)</dt>
-          <dd>1705</dd>
-        </div>
-        <div>
-          <dt>JEE Main 2021 percentile</dt>
-          <dd>97.3</dd>
-        </div>
-        <div>
-          <dt>Microsoft certifications</dt>
-          <dd>4</dd>
-        </div>
-      </dl>
 
       <!-- ABOUT -->
       <section class="section wrap" id="about" aria-labelledby="about-h">
         <div class="section__head">
-          <h2 id="about-h">About</h2>
+          <h2 id="about-h">About <span>Me</span></h2>
         </div>
 
         <div class="section__body">
-          <p class="about__text">
-            Greetings of the day! My name is Santhosh Reddy Dwarampudi, a resident of Anaparthi. I completed my
-            Bachelor of Technology in Computer Science &amp; Engineering at the
-            <strong>National Institute of Technology, Srinagar</strong>, Jammu &amp; Kashmir, India. I joined
-            <strong>MAQ Software</strong>, Hyderabad, as a Software Engineer I in July 2025. As a tech enthusiast, I
-            am passionate about contributing to innovative projects that make a real difference. I follow industry
-            trends closely and keep learning, which helps me stay aligned with the evolving IT landscape. I aspire to
-            apply my technical skills to real-world challenges while continuing to grow in the field, and I am always
-            eager to connect with IT professionals who share this enthusiasm and to learn from their experiences.
-          </p>
+          <div class="about">
+            <figure class="about__photo">
+              <img
+                src="./assets/images/Santhosh.jpg"
+                alt="Santhosh Reddy in sunglasses and a printed shirt, smiling"
+                width="900"
+                height="1600"
+              />
+            </figure>
 
-          <details class="more">
+            <p class="about__text">
+              <span class="about__hello">Greetings of the day!</span>
+              My name is Santhosh Reddy Dwarampudi, a resident of Anaparthi. I completed my
+              Bachelor of Technology in Computer Science &amp; Engineering at the
+              <strong>National Institute of Technology, Srinagar</strong>, Jammu &amp; Kashmir, India. I joined
+              <strong>MAQ Software</strong>, Hyderabad, as a Software Engineer I in July 2025. As a tech enthusiast,
+              I am passionate about contributing to innovative projects that make a real difference. I follow
+              industry trends closely and keep learning, which helps me stay aligned with the evolving IT landscape.
+              I aspire to apply my technical skills to real-world challenges while continuing to grow in the field,
+              and I am always eager to connect with IT professionals who share this enthusiasm and to learn from their
+              experiences.
+            </p>
+          </div>
+
+          <details class="more more--center">
             <summary class="btn btn--primary btn--sm">
               <span class="more__closed">Read more</span>
               <span class="more__opened">Show less</span>
@@ -299,7 +333,7 @@
       <!-- EDUCATION -->
       <section class="section wrap" id="education" aria-labelledby="education-h">
         <div class="section__head">
-          <h2 id="education-h">Education</h2>
+          <h2 id="education-h">My <span>Education</span></h2>
         </div>
 
         <div class="section__body">
@@ -362,7 +396,7 @@
       <!-- WORK -->
       <section class="section wrap" id="work" aria-labelledby="work-h">
         <div class="section__head">
-          <h2 id="work-h">My Work Experience</h2>
+          <h2 id="work-h">My <span>Work Experience</span></h2>
         </div>
 
         <div class="section__body">
@@ -516,7 +550,7 @@
       <!-- PROJECTS -->
       <section class="section wrap" id="projects" aria-labelledby="projects-h">
         <div class="section__head">
-          <h2 id="projects-h">Projects</h2>
+          <h2 id="projects-h">My <span>Projects</span></h2>
         </div>
 
         <div class="section__body">
@@ -642,7 +676,7 @@
       <!-- CREDENTIALS -->
       <section class="section wrap" id="credentials" aria-labelledby="credentials-h">
         <div class="section__head">
-          <h2 id="credentials-h">Credentials</h2>
+          <h2 id="credentials-h">My <span>Credentials</span></h2>
         </div>
 
         <div class="section__body">
@@ -724,36 +758,7 @@
             <textarea id="cf-message" name="body" rows="8" placeholder="Your Message" required></textarea>
 
             <button class="btn btn--primary" type="submit">Submit</button>
-            <p class="form__note">Submitting opens your email app with this message ready to send.</p>
           </form>
-
-          <p>Or email me directly</p>
-
-          <div class="contact__email">
-            <a href="mailto:dsanthoshreddy2003@gmail.com">dsanthoshreddy2003@gmail.com</a>
-            <button class="btn btn--ghost btn--sm" type="button" data-copy="dsanthoshreddy2003@gmail.com" hidden>
-              <svg class="icon" aria-hidden="true"><use href="#i-copy" /></svg>
-              <span data-copy-label>Copy</span>
-            </button>
-          </div>
-
-          <ul class="contact__links">
-            <li>
-              <a class="link" href="https://www.linkedin.com/in/d-santhosh-reddy/" target="_blank" rel="noopener noreferrer">
-                LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="link" href="https://github.com/SanthoshReddy8" target="_blank" rel="noopener noreferrer">
-                GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
-              </a>
-            </li>
-            <li>
-              <a class="link" href="https://www.instagram.com/santhoshreddy.8/" target="_blank" rel="noopener noreferrer">
-                Instagram <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
-              </a>
-            </li>
-          </ul>
         </div>
       </section>
     </main>

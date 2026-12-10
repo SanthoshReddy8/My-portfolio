@@ -45,19 +45,32 @@ function updateNav() {
 updateNav();
 window.addEventListener("scroll", updateNav, { passive: true });
 
-// Copy email
-const copyBtn = document.querySelector("[data-copy]");
+// Mobile menu (the button stays hidden until this script runs)
+const menuToggle = document.querySelector("[data-menu-toggle]");
 
-if (copyBtn && navigator.clipboard) {
-  const copyLabel = copyBtn.querySelector("[data-copy-label]");
-  copyBtn.hidden = false;
-  copyBtn.addEventListener("click", function () {
-    navigator.clipboard.writeText(copyBtn.dataset.copy).then(function () {
-      copyLabel.textContent = "Copied";
-      setTimeout(function () {
-        copyLabel.textContent = "Copy";
-      }, 2000);
-    });
+if (menuToggle) {
+  const setMenu = function (open) {
+    nav.classList.toggle("is-open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    menuToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  };
+
+  menuToggle.hidden = false;
+  menuToggle.addEventListener("click", function () {
+    setMenu(!nav.classList.contains("is-open"));
+  });
+
+  document.addEventListener("click", function (event) {
+    const outside = !nav.contains(event.target);
+    const onLink = event.target.closest(".nav__links a");
+    if (outside || onLink) setMenu(false);
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && nav.classList.contains("is-open")) {
+      setMenu(false);
+      menuToggle.focus();
+    }
   });
 }
 
