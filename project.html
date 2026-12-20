@@ -9,7 +9,7 @@
       content="Project descriptions for MargRakshak, Sign Language Recognition, JalRakshak, Nexora and Algorithms Visualizer by Santhosh Reddy Dwarampudi."
     />
     <meta name="author" content="Santhosh Reddy Dwarampudi" />
-    <meta name="theme-color" content="#f3f6fa" />
+    <meta name="theme-color" content="#fafaf8" />
 
     <link
       rel="icon"
@@ -36,7 +36,7 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/style.css?v=2" />
   </head>
 
   <body>
@@ -58,10 +58,10 @@
 
     <header class="nav" data-nav>
       <div class="wrap nav__in">
-        <a class="nav__brand" href="./index.html">Santhosh Reddy</a>
+        <a class="nav__brand" href="./index.html" aria-label="Santhosh Reddy, home">SR<span>.</span></a>
 
         <div class="nav__actions">
-          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch colour theme" title="Switch colour theme">
             <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon" /></svg>
             <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun" /></svg>
           </button>
@@ -74,19 +74,23 @@
     </header>
 
     <main class="pd-page wrap" id="main">
-      <h1 class="pd-page__title">Project <span>Description</span></h1>
+      <h1 class="sr-only">Project details</h1>
 
       <!-- MARGRAKSHAK -->
       <article class="pd" id="margrakshak">
-        <h2 class="pd__name">MargRakshak</h2>
-
-        <h3>Project Overview</h3>
-        <p>
-          MargRakshak is a civic complaint platform. Citizens report potholes, garbage, water leaks and broken
-          streetlights, then follow each complaint through to resolution. "Marg Rakshak" means "guardian of the road".
-          The project is being built in phases: the first phase (accounts and complaint submission) is complete, and
-          the AI features come next.
-        </p>
+        <header class="pd__head">
+          <div>
+            <p class="label">01 / Civic reporting</p>
+            <h2 class="pd__name">MargRakshak</h2>
+            <p>
+              A resident reports a broken streetlight. Reviewers pick it up from a shared queue and the resident
+              can see what changed, when, and why. MargRakshak is an independent community platform, not a
+              government reporting service.
+            </p>
+          </div>
+          <img class="project__shot" src="./assets/images/margrakshak.webp" width="1240" height="888"
+            alt="MargRakshak homepage showing issue categories and sample report counts" />
+        </header>
 
         <h3>Technologies Used</h3>
         <ol class="pd__list">
@@ -108,10 +112,9 @@
             <strong>Complaint submission:</strong> title, category, description and an optional address or landmark.
             Double clicks and retries never create a duplicate.
           </li>
-          <li>
-            <strong>My Complaints:</strong> every complaint you have filed with its ID, category, location, date and
-            status (Pending, In progress, Resolved or Rejected), plus summary counts.
-          </li>
+          <li><strong>My Complaints:</strong> status counts and a dated history of updates and reviewer notes.</li>
+          <li><strong>Review queue:</strong> reviewers filter reports by status, start work, resolve or reject reports.</li>
+          <li><strong>MargMitra:</strong> a local assistant suggests report categories in English, Telugu, and Hindi.</li>
           <li><strong>Community:</strong> a shared board where signed-in users post updates for everyone to read.</li>
           <li><strong>Articles:</strong> short guides on reporting well and staying safe around road hazards.</li>
           <li><strong>Responsive layout:</strong> works from phone widths up to desktop.</li>
@@ -129,6 +132,10 @@
             creating a second one.
           </li>
           <li>
+            <strong>Concurrent reviews:</strong> a decision only goes through if the report still has the status
+            the reviewer saw. The update and its history entry commit in the same transaction.
+          </li>
+          <li>
             <strong>Same-origin API:</strong> the Vite dev server proxies /api to the backend, so the session cookie
             stays first-party and no CORS setup is needed.
           </li>
@@ -140,7 +147,7 @@
           <li>GPS capture and map visualization.</li>
           <li>Duplicate complaint detection.</li>
           <li>Severity scoring and priority assignment.</li>
-          <li>AI complaint summaries and an admin dashboard.</li>
+          <li>AI-generated complaint summaries.</li>
         </ol>
 
         <div class="pd__actions">
@@ -151,21 +158,25 @@
             rel="noopener noreferrer"
           >
             <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
-            GitHub Link
+            View on GitHub
           </a>
-          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+          <a class="link pd__next" href="#sign-language">Next project <svg class="icon" aria-hidden="true"><use href="#i-back" /></svg></a>
         </div>
       </article>
 
       <!-- SIGN LANGUAGE RECOGNITION -->
       <article class="pd" id="sign-language">
-        <h2 class="pd__name">Real-Time Sign Language Recognition</h2>
-
-        <h3>Project Overview</h3>
-        <p>
-          A real-time sign language recognition system that uses computer vision and machine learning to identify hand
-          gestures and translate them into text.
-        </p>
+        <header class="pd__head">
+          <div>
+            <p class="label">02 / Computer vision</p>
+            <h2 class="pd__name">Real-Time Sign Language Recognition</h2>
+            <p>
+              A single frame can miss the movement that defines a gesture. This system follows hand landmarks
+              across video frames to classify a moving sign and display its prediction as text.
+            </p>
+          </div>
+          <div class="print print--hand" aria-hidden="true"></div>
+        </header>
 
         <h3>Technologies Used</h3>
         <ol class="pd__list">
@@ -191,22 +202,25 @@
             rel="noopener noreferrer"
           >
             <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
-            GitHub Link
+            View on GitHub
           </a>
-          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+          <a class="link pd__next" href="#jalrakshak">Next project <svg class="icon" aria-hidden="true"><use href="#i-back" /></svg></a>
         </div>
       </article>
 
       <!-- JALRAKSHAK -->
       <article class="pd" id="jalrakshak">
-        <h2 class="pd__name">JalRakshak</h2>
-
-        <h3>Project Overview</h3>
-        <p>
-          JalRakshak is a civic issue reporting platform. Citizens report water leaks, blocked drains, garbage, broken
-          streetlights and road damage, upvote reports from their neighbours and track each report until it is
-          resolved.
-        </p>
+        <header class="pd__head">
+          <div>
+            <p class="label">03 / Community search</p>
+            <h2 class="pd__name">JalRakshak</h2>
+            <p>
+              Neighbours can search for a water leak, blocked drain, or damaged road before filing a report.
+              If someone has already flagged it, they can upvote that report and follow its progress.
+            </p>
+          </div>
+          <div class="print print--map" aria-hidden="true"></div>
+        </header>
 
         <h3>Technologies Used</h3>
         <ol class="pd__list">
@@ -251,28 +265,31 @@
             rel="noopener noreferrer"
           >
             <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
-            GitHub Link
+            View on GitHub
           </a>
-          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+          <a class="link pd__next" href="#nexora">Next project <svg class="icon" aria-hidden="true"><use href="#i-back" /></svg></a>
         </div>
       </article>
 
       <!-- NEXORA -->
       <article class="pd" id="nexora">
-        <h2 class="pd__name">Nexora</h2>
-
-        <h3>Project Overview</h3>
-        <p>
-          Nexora automates everyday business processes with AI to cut manual effort. It brings together email
-          analysis, video summarization, document processing and a chatbot for customer service, reducing manual
-          effort by up to 40%.
-        </p>
+        <header class="pd__head">
+          <div>
+            <p class="label">04 / AI automation</p>
+            <h2 class="pd__name">Nexora</h2>
+            <p>
+              Nexora brings email analysis, video summaries, invoice processing, and a customer service chatbot
+              into one application. Automating these tasks reduced manual effort by up to 40%.
+            </p>
+          </div>
+          <div class="print print--audio" aria-hidden="true"></div>
+        </header>
 
         <h3>Technologies Used</h3>
         <ol class="pd__list">
           <li>
-            <strong>AI models:</strong> a custom-trained Logistic Regression model with TF-IDF vectorization, the
-            Google Gemini API and OpenAI Whisper.
+            <strong>AI models:</strong> a custom-trained Logistic Regression model with TF-IDF vectorization and
+            OpenAI Whisper. The project originally used the Google Gemini API and now includes local Ollama integration.
           </li>
           <li><strong>Data processing:</strong> Pandas, NumPy, PyPDF2 and Camelot.</li>
           <li><strong>Frontend:</strong> React and Tailwind CSS.</li>
@@ -300,8 +317,8 @@
         <h3>Implementation Details</h3>
         <ol class="pd__list">
           <li>
-            <strong>Email analysis:</strong> the custom Logistic Regression model works alongside Gemini to detect
-            sentiment. The custom model reaches an accuracy of 95.81%.
+            <strong>Email analysis:</strong> the custom Logistic Regression model detects sentiment with a reported
+            accuracy of 95.81%.
           </li>
           <li>
             <strong>Video summarization:</strong> the audio track is extracted, transcribed with Whisper and then
@@ -321,22 +338,25 @@
             rel="noopener noreferrer"
           >
             <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
-            GitHub Link
+            View on GitHub
           </a>
-          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+          <a class="link pd__next" href="#algorithms-visualizer">Next project <svg class="icon" aria-hidden="true"><use href="#i-back" /></svg></a>
         </div>
       </article>
 
       <!-- ALGORITHMS VISUALIZER -->
       <article class="pd" id="algorithms-visualizer">
-        <h2 class="pd__name">Algorithms Visualizer</h2>
-
-        <h3>Project Overview</h3>
-        <p>
-          Algorithms Visualizer is a web page that animates how common algorithms work, one step at a time. It has
-          three visualizers: searching and sorting on an array of bars, traversals on a tree, and traversals on a
-          graph.
-        </p>
+        <header class="pd__head">
+          <div>
+            <p class="label">05 / Interactive learning</p>
+            <h2 class="pd__name">Algorithms Visualizer</h2>
+            <p>
+              How does a sort rearrange an array? Which node will a traversal visit next? Three interactive views
+              show each step on an array, a tree, or a graph.
+            </p>
+          </div>
+          <div class="print print--sort" aria-hidden="true"></div>
+        </header>
 
         <h3>Technologies Used</h3>
         <ol class="pd__list">
@@ -369,7 +389,7 @@
             rel="noopener noreferrer"
           >
             <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
-            GitHub Link
+            View on GitHub
           </a>
           <a
             class="btn btn--ghost"
@@ -377,9 +397,9 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            View Project
+            Live demo
           </a>
-          <a class="btn btn--ghost" href="./index.html#projects">Back to projects</a>
+          <a class="link pd__next" href="./index.html#projects">Back to projects <svg class="icon" aria-hidden="true"><use href="#i-back" /></svg></a>
         </div>
       </article>
     </main>
@@ -389,6 +409,6 @@
       <a class="link" href="./index.html">Back to portfolio</a>
     </footer>
 
-    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/script.js?v=2"></script>
   </body>
 </html>
