@@ -1,7 +1,7 @@
 {
   "name": "portfolio",
   "version": "0.1.0",
-  "homepage": "https://maneesh18.github.io/myPortfolio/",
+  "homepage": "https://santhoshreddy8.github.io/My-portfolio/",
   "private": true,
   "dependencies": {
     "@emailjs/browser": "^3.11.0",
