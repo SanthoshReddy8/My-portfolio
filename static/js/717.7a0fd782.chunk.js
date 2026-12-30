@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkportfolio=self.webpackChunkportfolio||[]).push([[717],{717:(e,p,s)=>{e.exports=s.p+"static/media/databricks.774c096af785f92c0e1f.png"}}]);

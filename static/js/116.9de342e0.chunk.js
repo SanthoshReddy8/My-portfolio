@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkportfolio=self.webpackChunkportfolio||[]).push([[116],{116:(a,e,o)=>{a.exports=o.p+"static/media/nexora.8dfad184963557fa4a83.png"}}]);

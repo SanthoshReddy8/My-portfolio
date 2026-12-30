@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkportfolio=self.webpackChunkportfolio||[]).push([[775],{775:(e,p,s)=>{e.exports=s.p+"static/media/sql.1fd1869c3be429162e76.png"}}]);

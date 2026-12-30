@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkportfolio=self.webpackChunkportfolio||[]).push([[429],{429:(a,e,p)=>{a.exports=p.p+"static/media/margrakshak.7d07ea05cf36794aec54.png"}}]);

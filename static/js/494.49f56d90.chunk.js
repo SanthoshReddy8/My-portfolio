@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkportfolio=self.webpackChunkportfolio||[]).push([[494],{494:(e,p,o)=>{e.exports=o.p+"static/media/azure.20d140ac29b2b3743d47.png"}}]);

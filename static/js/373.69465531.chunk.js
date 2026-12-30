@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkportfolio=self.webpackChunkportfolio||[]).push([[373],{373:(e,o,i)=>{e.exports=i.p+"static/media/signLanguageRecognition.2e0eb2756df2f6d310cf.png"}}]);
